@@ -1,4 +1,9 @@
-package PACKAGE_NAME;
+class Edge {
+    StateNode previous;
+    String addedPart;
 
-public class Edge {
+    Edge(StateNode previous, String addedPart) {
+        this.previous = previous;
+        this.addedPart = addedPart;
+    }
 }
